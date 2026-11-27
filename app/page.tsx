@@ -109,8 +109,8 @@ const experiences: Array<{
     period: { es: "2.º ciclo", en: "2nd cycle" },
     location: { es: "Ica, Perú", en: "Ica, Peru" },
     summary: {
-      es: "Tengo 17 años y estudio Ingeniería de Software en la UTP, sede Ica. Estoy construyendo una base sólida en programación y desarrollo web mediante proyectos propios.",
-      en: "I am 17 and study Software Engineering at UTP in Ica. I am building a strong foundation in programming and web development through personal projects.",
+      es: "Tengo 18 años y estudio Ingeniería de Software en la UTP, sede Ica. Estoy construyendo una base sólida en programación y desarrollo web mediante proyectos propios.",
+      en: "I am 18 and study Software Engineering at UTP in Ica. I am building a strong foundation in programming and web development through personal projects.",
     },
     bullets: [
       {

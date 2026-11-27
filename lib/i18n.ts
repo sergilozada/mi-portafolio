@@ -47,8 +47,8 @@ export const DICT = {
       en: "Software Engineering student.",
     },
     tagline: {
-      es: "Tengo 17 años y construyo proyectos web mientras avanzo en mi carrera.",
-      en: "I am 17 and build web projects while progressing through my degree.",
+      es: "Tengo 18 años y construyo proyectos web mientras avanzo en mi carrera.",
+      en: "I am 18 and build web projects while progressing through my degree.",
     },
     cv: { es: "Descargar CV", en: "Download CV" },
     hire: { es: "Contactarme", en: "Contact me" },

@@ -1,6 +1,6 @@
 # Sergi Lozada | Portfolio
 
-Este es mi portfolio personal como estudiante de Ingeniería de Software. Tengo 17 años, estudio en la Universidad Tecnológica del Perú (UTP), sede Ica, y actualmente voy por el segundo ciclo de la carrera.
+Este es mi portfolio personal como estudiante de Ingeniería de Software. Tengo 18 años, estudio en la Universidad Tecnológica del Perú (UTP), sede Ica, y actualmente voy por el segundo ciclo de la carrera.
 
 Lo he creado para mostrar mi progreso, las tecnologías que estoy aprendiendo y algunos de los proyectos que estoy construyendo.
 
