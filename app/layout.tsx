@@ -23,12 +23,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Sergi Lozada — Software Engineer & Tech Lead",
+  title: "Sergi Lozada — Estudiante de Ingeniería de Software",
   description:
-    "Portfolio inmersivo de Sergi Lozada — Software Engineer / Tech Lead. Experiencias web 3D con Next.js y React Three Fiber.",
+    "Portafolio de Sergi Lozada, estudiante de Ingeniería de Software en la UTP. Proyectos web, aplicaciones inmobiliarias y experiencias interactivas.",
   authors: [{ name: "Sergi Lozada" }],
   openGraph: {
-    title: "Sergi Lozada — Software Engineer & Tech Lead",
+    title: "Sergi Lozada — Estudiante de Ingeniería de Software",
     description:
       "Portfolio inmersivo con escena 3D interactiva. Next.js, React Three Fiber, GLSL.",
     type: "website",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sergi Lozada — Software Engineer & Tech Lead",
+    title: "Sergi Lozada — Estudiante de Ingeniería de Software",
     description:
       "Portfolio inmersivo con escena 3D interactiva. Next.js, React Three Fiber, GLSL.",
   },

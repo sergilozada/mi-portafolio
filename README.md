@@ -8,7 +8,7 @@ En lugar de una página estática, quería una experiencia con algo de personali
 
 ## Ver el portfolio
 
-- [Portfolio online](https://sergilozada.github.io/Mi-Portafolio/)
+- [Portfolio online](https://sergilozada.github.io/mi-portafolio/)
 - [Mi GitHub](https://github.com/sergilozada)
 - Email: [sergilozadaa@gmail.com](mailto:sergilozadaa@gmail.com)
 
@@ -65,8 +65,8 @@ También incluye un selector de idioma, cuatro temas visuales, modales de proyec
 Necesitas Node.js 20 o superior.
 
 ```bash
-git clone https://github.com/sergilozada/Mi-Portafolio.git
-cd Mi-Portafolio
+git clone https://github.com/sergilozada/mi-portafolio.git
+cd mi-portafolio
 npm install
 npm run dev
 ```

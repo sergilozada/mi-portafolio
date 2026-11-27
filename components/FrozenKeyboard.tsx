@@ -19,6 +19,7 @@ import { useSeason } from "@/components/SeasonProvider";
 import { useLanguage } from "@/components/LanguageProvider";
 import * as THREE from "three";
 import { SKILLS_GRID, type SkillIcon } from "@/lib/skills";
+import { publicAsset } from "@/lib/public-asset";
 
 // Per-section keyboard "states" — same idea as Naresh's animated-background-
 // config.ts, but for our R3F keyboard. Values are tweened toward via lerp
@@ -339,19 +340,11 @@ const KEY_SOUND_URLS = [
 const keySoundBuffers: (AudioBuffer | null)[] = [null, null];
 let keySoundsLoading: Promise<void> | null = null;
 
-function getSoundUrl(path: string): string {
-  if (typeof window === "undefined") return path;
-  const basePath = window.location.pathname.startsWith("/Mi-Portafolio")
-    ? "/Mi-Portafolio/"
-    : "/";
-  return `${basePath}${path}`;
-}
-
 function loadKeySounds(ctx: AudioContext): Promise<void> {
   if (keySoundsLoading) return keySoundsLoading;
   keySoundsLoading = Promise.all(
     KEY_SOUND_URLS.map((url, i) =>
-      fetch(getSoundUrl(url))
+      fetch(publicAsset(url))
         .then((r) => r.arrayBuffer())
         .then((buf) => ctx.decodeAudioData(buf))
         .then((decoded) => {
@@ -798,7 +791,7 @@ function Keyboard({ mobile }: { mobile: boolean }) {
                 letter stays fixed regardless of how long the title is. */}
             <Text3D
               key={hoveredIcon.slug}
-              font="/fonts/space_grotesk_bold.typeface.json"
+              font={publicAsset("fonts/space_grotesk_bold.typeface.json")}
               size={0.25}
               height={0.1}
               curveSegments={12}

@@ -32,10 +32,10 @@ const projects: Project[] = [
   {
     num: "01",
     name: {
-      es: "Gestor inmobiliario Villa Hermosa",
-      en: "Villa Hermosa Real Estate Manager",
+      es: "Control Villa Hermosa",
+      en: "Villa Hermosa Management",
     },
-    stack: ["TypeScript", "React", "PostgreSQL"],
+    stack: ["TypeScript", "React", "Firebase"],
     desc: {
       es: "Sistema de gestión inmobiliaria para clientes, lotes, cuotas, reportes y proyecciones.",
       en: "Real estate management system for clients, lots, instalments, reports and projections.",
@@ -45,7 +45,7 @@ const projects: Project[] = [
       en: "Application that centralises client, lot, instalment, reporting and projection management for a real estate project.",
     },
     github: "https://github.com/sergilozada/controlbienesraices-villahermosa",
-    highlights: ["typescript", "react", "postgresql"],
+    highlights: ["typescript", "react", "firebase"],
     align: "left",
     section: "project1",
   },
@@ -55,7 +55,7 @@ const projects: Project[] = [
       es: "Cotizador Villa Hermosa",
       en: "Villa Hermosa Quotation Tool",
     },
-    stack: ["React", "TypeScript", "CSS"],
+    stack: ["JavaScript", "Electron", "Python"],
     desc: {
       es: "Sistema de cotización inmobiliaria para lotes, clientes, pagos, cuotas y propuestas comerciales.",
       en: "Real estate quotation system for lots, clients, payments, instalments and sales proposals.",
@@ -65,7 +65,7 @@ const projects: Project[] = [
       en: "Tool for preparing Villa Hermosa lot quotations, managing clients and payments, and generating printable sales proposals.",
     },
     github: "https://github.com/sergilozada/cotizador-villahermosa",
-    highlights: ["react", "typescript", "css"],
+    highlights: ["javascript", "electron", "python"],
     align: "right",
     section: "project2",
   },
