@@ -26,17 +26,17 @@ Estoy construyendo mi base en programación y desarrollo web a través de proyec
 
 ## Proyectos destacados
 
-### [Control Bienes Raíces Villa Hermosa](https://github.com/sergilozada/controlbienesraices-villahermosa)
+### [Syntra](https://syntratech.pages.dev)
 
-Sistema de gestión inmobiliaria para clientes, lotes, cuotas, reportes y proyecciones.
+Sitio corporativo de mi empresa **Syntra**. Es uno de los proyectos principales de mi portafolio.
+
+### [Control Syntra](https://control-syntra.web.app)
+
+Aplicación de gestión que desarrollamos para Syntra, destacada junto a la web corporativa.
 
 ### [Cotizador Villa Hermosa](https://github.com/sergilozada/cotizador-villahermosa)
 
 Herramienta para preparar cotizaciones de lotes, gestionar pagos y generar propuestas comerciales.
-
-### [Web Villa Hermosa](https://github.com/sergilozada/web-villahermosa)
-
-Sitio web para presentar el Condominio Villa Hermosa y sus opciones de inversión.
 
 ## Tecnologías
 

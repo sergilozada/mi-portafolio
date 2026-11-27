@@ -31,26 +31,39 @@ type Project = ProjectDetail & {
 const projects: Project[] = [
   {
     num: "01",
-    name: {
-      es: "Control Villa Hermosa",
-      en: "Villa Hermosa Management",
-    },
-    stack: ["TypeScript", "React", "Firebase"],
+    name: { es: "Syntra", en: "Syntra" },
+    stack: ["Cloudflare Pages"],
     desc: {
-      es: "Sistema de gestión inmobiliaria para clientes, lotes, cuotas, reportes y proyecciones.",
-      en: "Real estate management system for clients, lots, instalments, reports and projections.",
+      es: "Sitio corporativo de Syntra, mi empresa. El punto de entrada para conocer su presencia digital.",
+      en: "Corporate website for Syntra, my company. A starting point for discovering its digital presence.",
     },
     details: {
-      es: "Aplicación para centralizar la gestión de clientes, lotes, cuotas, reportes y proyecciones de un proyecto inmobiliario.",
-      en: "Application that centralises client, lot, instalment, reporting and projection management for a real estate project.",
+      es: "La web de mi empresa Syntra forma parte de los proyectos principales de mi portafolio. Puedes explorar su presentación pública en el sitio oficial.",
+      en: "My company Syntra's website is one of the main projects in my portfolio. Explore its public presentation on the official site.",
     },
-    github: "https://github.com/sergilozada/controlbienesraices-villahermosa",
-    highlights: ["typescript", "react", "firebase"],
+    url: "https://syntratech.pages.dev",
+    badge: { es: "Mi empresa", en: "My company" },
     align: "left",
     section: "project1",
   },
   {
     num: "02",
+    name: { es: "Control Syntra", en: "Control Syntra" },
+    stack: ["Firebase Hosting"],
+    desc: {
+      es: "Aplicación de gestión desarrollada para Syntra, presentada junto al sitio corporativo de mi empresa.",
+      en: "Management application developed for Syntra, featured alongside my company's corporate website.",
+    },
+    details: {
+      es: "Control Syntra es la aplicación de gestión que desarrollamos para mi empresa. Complementa el sitio corporativo con una experiencia web orientada al trabajo del negocio.",
+      en: "Control Syntra is the management application we developed for my company. It complements the corporate website with a web experience designed for business operations.",
+    },
+    url: "https://control-syntra.web.app",
+    align: "right",
+    section: "project2",
+  },
+  {
+    num: "03",
     name: {
       es: "Cotizador Villa Hermosa",
       en: "Villa Hermosa Quotation Tool",
@@ -66,26 +79,6 @@ const projects: Project[] = [
     },
     github: "https://github.com/sergilozada/cotizador-villahermosa",
     highlights: ["javascript", "electron", "python"],
-    align: "right",
-    section: "project2",
-  },
-  {
-    num: "03",
-    name: {
-      es: "Web Villa Hermosa",
-      en: "Villa Hermosa Website",
-    },
-    stack: ["React", "TypeScript", "CSS"],
-    desc: {
-      es: "Sitio web inmobiliario para presentar el Condominio Villa Hermosa y sus opciones de inversión.",
-      en: "Real estate website presenting Villa Hermosa condominium and its investment options.",
-    },
-    details: {
-      es: "Página de presentación para comunicar las características del condominio Villa Hermosa y ayudar a potenciales compradores a conocer el proyecto.",
-      en: "Presentation website communicating Villa Hermosa condominium's features and helping potential buyers discover the project.",
-    },
-    github: "https://github.com/sergilozada/web-villahermosa",
-    highlights: ["react", "typescript", "css"],
     align: "left",
     section: "project3",
   },
